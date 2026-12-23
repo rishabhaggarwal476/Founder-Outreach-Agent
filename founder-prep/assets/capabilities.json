@@ -1,0 +1,14 @@
+{
+  "db": { "rules": [
+    {"path": "settings", "read": "owner", "write": "owner"},
+    {"path": "cases", "read": "owner", "write": "owner"},
+    {"path": "runs", "read": "owner", "write": "owner"},
+    {"path": "links", "read": "owner", "write": "owner"},
+    {"path": "linked", "read": "owner", "write": "owner"},
+    {"path": "sent", "read": "owner", "write": "owner"},
+    {"path": "demos", "read": "owner", "write": "owner"},
+    {"path": "demospace", "read": "owner", "write": "owner"}
+  ] },
+  "downloads": {},
+  "sample": { "webSearch": true, "images": true }
+}

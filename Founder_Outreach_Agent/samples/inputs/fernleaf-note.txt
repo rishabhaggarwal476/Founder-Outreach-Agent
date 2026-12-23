@@ -1,0 +1,7 @@
+SYNTHETIC EXAMPLE. Every name, company and figure here is invented for testing.
+
+Fernleaf Vision (fictional). Founder: Ravi Example, computer vision engineer.
+A camera and AI model that grades cashew kernels on a processing line. It replaces hand sorting by grade.
+Pitch claim: "97% accuracy, trained on our own library of 400,000 kernel images."
+Two processing plants run a free pilot. No revenue. The pitch says it costs 60% less than an imported sorting machine.
+Raising Rs 5 crore seed. Six people.

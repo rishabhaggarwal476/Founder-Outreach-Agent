@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sample Deal Review</title>
+<meta name="claude:search" content="Sample Deal Review: an invented deal log used to test connections with Founder Prep. Shows earlier assessments, meeting notes, concerns and decisions for made-up companies, and records received from Founder Prep.">
+<style>:root{color-scheme:light;--bg:#FFFFFF;--ink:#1E1E2D;--mut:#585864;--line:#D9D9D9;--teal:#023564}*{box-sizing:border-box;min-width:0}body{margin:0;padding:20px;background:var(--bg);color:var(--ink);font:16px/1.5 "Libre Franklin",Arial,sans-serif}h1{font-size:26px;line-height:1.15;margin:0 0 4px}h1{border-bottom:4px solid #A1C944;padding-bottom:10px}h2{font-size:19px;margin:24px 0 8px;color:#023564}thead{background:#EDF5EC}.m{color:var(--mut);font-size:14px;margin:0}table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:start;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);white-space:pre-line}th{font-size:14px;color:var(--mut)}@media(max-width:600px){thead{display:none}tr,td{display:block;border:0;padding:2px 0}tr{border-bottom:1px solid var(--line);padding:10px 0}}</style></head><body>
+<h1>Sample Deal Review</h1><p class="m">Every name and entry here is invented. This page exists to test a connection from Founder Prep.</p><p class="m" id="state">Waiting for a request from Founder Prep.</p>
+<h2>Deal log</h2><table><thead><tr><th>Company</th><th>Type and date</th><th>Entry</th></tr></thead><tbody id="log"></tbody></table>
+<h2>Received from Founder Prep</h2><div id="inbox"><p class="m">Nothing received yet.</p></div>
+<script>/*__LINK_CORE__*/</script><script>/*__LINK_REPLY__*/</script>
+<script>{
+const ALLOW=[/*__ALLOW__*/];
+const RECORDS=/*__RECORDS__*/;
+const $=i=>document.getElementById(i),row=(...c)=>{const r=document.createElement("tr");for(const t of c){const d=document.createElement("td");d.textContent=t;r.append(d)}return r};
+for(const r of RECORDS)$("log").append(row(r.company||"Market note",r.type+"\n"+r.date+(r.author?"\n"+r.author:""),r.title+"\n"+r.text));
+(async()=>{const use=n=>window.claude&&window.claude.use?window.claude.use(n).catch(()=>null):null;const db=await use("db");
+ if(db)db.collection(FounderPrepLink.INBOX).onSnapshot(s=>{if(!s.docs.length)return;const t=document.createElement("table"),b=document.createElement("tbody");t.append(b);for(const d of s.docs){const v=d.data();b.append(row(v.company||"",(v.type||"")+"\n"+(v.date||"")+"\n"+(v.author||""),(v.title||"")+"\n"+(v.text||"")))}$("inbox").replaceChildren(t)},()=>{});
+ await FounderPrepLink.start({name:"Sample Deal Review",allow:ALLOW,find:async()=>RECORDS,save:true,onAnswer:()=>{$("state").textContent="Answered Founder Prep just now."}})})();
+}</script></body></html>

@@ -1,0 +1,9 @@
+﻿Claim ID,Claim,Label,Source,Date,Location or link,Confidence and why
+C1,"Revenue ₹120.4 crore in FY26, down from ₹175.5 crore",Independently reported,S3,2026-11-30,https://entrackr.com/fintrackr/qureais-revenue-plunges-to-rs-120-cr-in-fy26-losses-jump-248x-to-rs-223-cr-12853434,High: press report of registrar filing; filing not opened
+C2,"India was ₹4 crore, or 3%, of FY26 revenue",Independently reported,S3,2026-11-30,https://entrackr.com/fintrackr/qureais-revenue-plunges-to-rs-120-cr-in-fy26-losses-jump-248x-to-rs-223-cr-12853434,High: same report
+C3,Founded in 2016 by Prashant Warier and Pooja Rao,Independently reported,S4,2026-09,https://tracxn.com/d/companies/qureai/__QfqJ14wDyhMbUvOibApm4cgaquEx22FBbT11aIuIIFc,High: several profiles agree on Warier; Rao from one database and one report
+C4,26 US-cleared findings,Company claim,S8,2026-02-26,https://www.qure.ai/us/news-press-coverages/qure.ai-nets-six-new-indications-cleared-by-the-fda-taking-the-chest-x-ray-crown-in-the-radiology-ai-race,Medium: not checked in the regulator's database
+C5,qXR met the WHO minimum target in a seven-country comparison,Independently corroborated,S5,"2024-06, later published",https://www.medrxiv.org/content/10.1101/2024.06.19.24309061v1.full,High: independent authors; version 4 tested
+C6,Lunit and Nexus significantly outperformed other products in a South African survey,Independently corroborated,S6,2024,https://www.thelancet.com/journals/landig/article/PIIS2589-7500(24)00118-3/fulltext,High: journal abstract; full text not opened
+C7,Reason for the FY26 revenue fall,Unknown,none,,,Not given in the report read
+C8,Edge rests on clearances and distribution more than accuracy,Investor inference,"S5, S6",2026-12-23,https://www.medrxiv.org/content/10.1101/2024.06.19.24309061v1.full https://www.thelancet.com/journals/landig/article/PIIS2589-7500(24)00118-3/fulltext,Medium

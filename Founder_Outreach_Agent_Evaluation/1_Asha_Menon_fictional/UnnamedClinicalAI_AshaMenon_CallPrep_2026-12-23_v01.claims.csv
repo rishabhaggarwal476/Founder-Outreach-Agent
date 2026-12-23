@@ -1,0 +1,13 @@
+﻿Claim ID,Claim,Label,Source,Date,Location or link,Confidence and why
+C1,Eight-person team led by a founder with a PhD from an unspecified IIT,Company claim,S1,Not dated,,Low: supplied text only
+C2,Two hospital pilots and no revenue,Company claim,S1,Not dated,,"Medium: an admission against interest, no documents"
+C3,Training data is proprietary,Company claim,S1,Not dated,,Low: no agreement seen
+C4,Running costs are substantially lower than large general models,Company claim,S1,Not dated,,Low: no method or figure
+C5,Qure.ai FY26 revenue ₹120.4 crore (FY25 ₹175.5 crore) and loss of ₹223 crore,Independently reported,S2,2026-11-30,https://entrackr.com/fintrackr/qureais-revenue-plunges-to-rs-120-cr-in-fy26-losses-jump-248x-to-rs-223-cr-12853434,High: press report of registrar filing; filing not opened
+C6,India was about ₹4 crore of Qure.ai FY26 revenue,Independently reported,S3,2026-12,https://startupchai.substack.com/p/qureais-problem-isnt-its-technology,Low: one commentary; check the filing
+C7,MedGemma evaluations used primarily English prompts,Third-party statement about its own product,S4,2026-12,https://developers.google.com/health-ai-developer-foundations/medgemma/model-card,High: maker's own stated limitation
+C8,CDSCO final software guidance issued 21 July 2026,Independently corroborated,S7,2026-07-21,https://asiaactual.com/blog/india-medical-device-software-guidance/,High: several independent summaries agree; original not opened
+C9,Main data protection duties start 13 May 2027,Independently corroborated,S8,2025-11-13,https://www.dsci.in/files/content/knowledge-centre/2025/Insight-Brief-on-DPDP-Rules.pdf,High: several advisers agree on the date
+C10,Hospital treatment consent does not by itself permit AI training,Legal opinion,S9,Not stated,https://acuitylaw.co.in/beyond-the-compliance-checkbox-sector-specific-compliance-under-the-dpdp-act/,Medium: one firm's reading; take counsel's advice
+C11,Clinician time outweighs model running cost,Investor inference,none,2026-12-23,,"Medium: follows from stated assumptions, not measured"
+C12,"Base model, languages, scan types, hospitals and accuracy",Unknown,none,,,Not supplied

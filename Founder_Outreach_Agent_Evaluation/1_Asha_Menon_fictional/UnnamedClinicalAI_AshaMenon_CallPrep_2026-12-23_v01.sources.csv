@@ -1,0 +1,13 @@
+﻿Source ID,Title,Link or file,Date,How it was read,Note
+S1,Supplied fictional case description,"Assignment text, Private demonstration A",Undated,Read in full,
+S2,Entrackr: Qure.ai FY26 revenue and loss,https://entrackr.com/fintrackr/qureais-revenue-plunges-to-rs-120-cr-in-fy26-losses-jump-248x-to-rs-223-cr-12853434,30 Nov 2026,Extract,
+S3,StartupChai commentary on who pays Qure.ai,https://startupchai.substack.com/p/qureais-problem-isnt-its-technology,About 1 Dec 2026,Extract,
+S4,Google: MedGemma model card (version 2),https://developers.google.com/health-ai-developer-foundations/medgemma/model-card,December 2026,Extract,
+S5,"MedGemma technical report, arXiv 2507.05201",https://arxiv.org/pdf/2507.05201,"July 2025, later revised",Extract,
+S6,Google Research: MedGemma 1.5 release and licence note,https://research.google/blog/next-generation-medical-image-interpretation-with-medgemma-15-and-medical-speech-to-text-with-medasr/,January 2026,Extract,Licence for version 2 not checked.
+S7,Asia Actual: India finalises medical device software guidance,https://asiaactual.com/blog/india-medical-device-software-guidance/,Event 21 Jul 2026,Extract,
+S8,Data Security Council of India: brief on the data protection rules,https://www.dsci.in/files/content/knowledge-centre/2025/Insight-Brief-on-DPDP-Rules.pdf,November 2025,Extract,
+S9,Acuity Law: sector compliance under the data protection act,https://acuitylaw.co.in/beyond-the-compliance-checkbox-sector-specific-compliance-under-the-dpdp-act/,Not stated,Extract,
+S10,eHealth: O-Health raises funding,https://ehealth.eletsonline.com/2026/11/o-health-edge-ai-funding/,3 Nov 2026,Extract,
+S11,"eCorpIT: AI diagnosis at Indian hospitals, 2026",https://ecorpit.com/ai-medical-diagnosis-indian-hospitals-2026/,June 2026,Extract,Used only for 5C Network's category.
+S12,"MMTClinic: clinical benchmark in five languages, arXiv 2609.04842",https://arxiv.org/pdf/2609.04842,September 2026,Extract,"Uses time-series inputs, not scans, so it is an indirect comparison."

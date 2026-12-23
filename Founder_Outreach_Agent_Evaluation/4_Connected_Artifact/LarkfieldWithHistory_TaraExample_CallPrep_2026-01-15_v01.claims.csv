@@ -1,0 +1,9 @@
+﻿Claim ID,Claim,Label,Source,Date,Location or link,Confidence and why
+C1,"One of three factories pays ₹40,000 a month",Company claim,S1,Undated,,"Medium: specific, no invoice seen"
+C2,Locates leaks to within half a metre on a running line,Company claim,S1,Undated,,Low: no test described
+C3,The sensing element is bought in,Company claim,S2,Undated,,High: admission by the founder
+C4,"A kit costs about ₹60,000 to build",Company claim,S2,Undated,,Medium: founder's estimate
+C5,Cost of site visits,Unknown,none,,,Founder says it is not costed
+C6,Team passed in July 2025 with two conditions for revisiting,Internal record,S7,2025-07-10,,High: written by a team member
+C7,₹40 lakh raised from friends and family,Company claim,S4,2025-06-12,,"Low: said by the founder, no documents"
+C8,"Maintenance heads can approve about ₹50,000 alone",Internal record,S8,2025-05-20,,Medium: from a few calls

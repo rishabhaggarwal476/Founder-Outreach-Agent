@@ -1,0 +1,357 @@
+{
+ "schema": 1,
+ "id": "example-fernleaf",
+ "company": "Fernleaf Vision (fictional)",
+ "founder": "Ravi Example",
+ "decision": "",
+ "notes": "",
+ "meta": {
+  "date": "2026-01-15",
+  "version": 1,
+  "runMode": "preliminary",
+  "stage": "Pre-revenue, seeking seed",
+  "location": "Undisclosed",
+  "ask": "₹5 crore seed",
+  "banner": "Synthetic example. Every name and figure is invented. No web research was done."
+ },
+ "oneLiner": "Fernleaf says it sells cashew processors a camera and AI model that grade kernels on the line. It replaces hand sorting. [S1]",
+ "recommendation": {
+  "view": "Take call",
+  "reasons": [
+   "The job is narrow and measurable: each kernel either gets the right grade or it does not.",
+   "Both plants use it free, so willingness to pay is untested. [S1]",
+   "The 97% figure has no stated test, grade mix or line speed behind it. [S1]"
+  ],
+  "unresolved": "whether accuracy holds at full line speed in a plant the model has not seen.",
+  "wouldChange": "up, a blind test at a third plant and one paid order. Down, errors concentrated in the highest-priced grades.",
+  "objective": "learn how 97% was measured and what each pilot plant needs to see before paying."
+ },
+ "priorityTopics": [
+  {
+   "topic": "how 97% was measured",
+   "q": 3
+  },
+  {
+   "topic": "standard model comparison",
+   "q": 4
+  },
+  {
+   "topic": "pilot to paid order",
+   "q": 7
+  }
+ ],
+ "outreach": {
+  "status": "Draft",
+  "subject": "Grading cashew kernels on the line",
+  "email": "Hi Ravi,\nI read about Fernleaf's camera system for grading cashew kernels as they move down the processing line. Taking a judgement that sorters make by hand and doing it at line speed is a specific problem, and I would like to hear what surprised you once it was running in a plant.\nI invest in early-stage technology companies in India. Would you have 30 minutes in the next two weeks for a first conversation?\n[Your name]\n[Firm]",
+  "linkedin": "Hi Ravi, Fernleaf's work on grading cashew kernels on a moving line caught my attention. I invest in early-stage technology in India and would like to hear what surprised you once it was running in a plant. Open to a 30-minute call? [Your name]",
+  "personalisation": {
+   "detail": "grades kernels on a processing line, replacing hand sorting. Supplied note.",
+   "source": "S1"
+  }
+ },
+ "sections": [
+  {
+   "title": "Founder and team",
+   "blocks": [
+    {
+     "p": "Ravi Example is a computer vision engineer leading six people. [S1] Food-processing sales experience and hardware service experience are unknown."
+    },
+    {
+     "implication": "the team can probably build the model. Selling and servicing equipment inside plants is unproven."
+    }
+   ]
+  },
+  {
+   "title": "Product, workflow and buyer",
+   "blocks": [
+    {
+     "p": "A camera sits over the line and the model assigns a grade. [S1] Who removes a misgraded kernel, and whether the system sorts or only labels, are unknown. The plant owner is the likely buyer, which is inference."
+    },
+    {
+     "implication": "if people still remove kernels by hand, the labour saving is smaller than the pitch implies."
+    }
+   ]
+  },
+  {
+   "title": "Adoption, market and buying behaviour",
+   "blocks": [
+    {
+     "p": "Two plants run free pilots and there is no revenue. [S1] Pilot length, success measures and decision dates were not given."
+    },
+    {
+     "implication": "treat both as product tests, not demand."
+    }
+   ]
+  },
+  {
+   "title": "Funding timeline and recent news",
+   "blocks": [
+    {
+     "p": "The company is raising ₹5 crore. No earlier round is mentioned. [S1] News was not searched because the company is invented."
+    }
+   ]
+  },
+  {
+   "title": "Competitive comparison",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Alternative",
+       "Buyer and use",
+       "Independent evidence",
+       "Cost and switching"
+      ],
+      "rows": [
+       [
+        "Hand sorting",
+        "Every plant",
+        "Not researched",
+        "Wages; no change to the line"
+       ],
+       [
+        "Imported optical sorter",
+        "Larger plants",
+        "Not researched",
+        "Fernleaf claims to cost 60% less; basis not given [S1]"
+       ],
+       [
+        "Integrator using a standard vision model",
+        "Plants with an equipment supplier",
+        "Not researched",
+        "Needs labelled images and a camera rig"
+       ]
+      ]
+     }
+    },
+    {
+     "implication": "hand sorting is most likely to win the next plant, because it needs no capital and sorters already know the grades."
+    }
+   ]
+  },
+  {
+   "title": "Technical assessment",
+   "blocks": [
+    {
+     "p": "**Strongest claim:** 97% accuracy from a library of 400,000 of its own images. [S1] **Cheapest credible alternative:** a standard open vision model tuned on a few thousand labelled kernels with the same camera."
+    },
+    {
+     "table": {
+      "head": [
+       "Layer",
+       "Status",
+       "What to establish"
+      ],
+      "rows": [
+       [
+        "Images and rights",
+        "Claimed as its own [S1]",
+        "Which plants, and whether plants may stop their use"
+       ],
+       [
+        "Labels",
+        "Unknown",
+        "Who graded, and how often two graders agree"
+       ],
+       [
+        "Model",
+        "Unknown",
+        "Built or tuned from a standard model"
+       ],
+       [
+        "Camera and lighting",
+        "Unknown",
+        "Custom or off the shelf"
+       ],
+       [
+        "Evaluation",
+        "97%, basis unknown [S1]",
+        "Accuracy by grade, at line speed, in an unseen plant"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "**Why one number is not enough.** If 90% of kernels are one common grade, a model that always says that grade scores 90%. These figures are an investor illustration, not company data."
+    },
+    {
+     "p": "**Provisional view:** the image library may help; confidence is low. **Strongest counterargument:** a rival can collect enough images in a few weeks at one plant. **Decisive test:** 2,000 kernels from a third plant, graded separately by two experienced sorters, at normal line speed. The baseline is a standard model tuned on the same number of images. Success is at least 95% agreement in every priced grade and half the baseline's errors. These thresholds are investor judgement, and no test has been run."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "q": "What did you see on a sorting floor that made cashew grading the first problem to solve?",
+   "why": "Tests founder insight. The note gives a vision background but no plant experience. [S1]",
+   "credible": "A specific plant, a costly grading mistake and who paid for it.",
+   "diligence": "The answer is that the technology could apply to any crop."
+  },
+  {
+   "id": "q2",
+   "q": "When the model grades a kernel, what physically moves it into the right bin?",
+   "why": "The note says grading, not sorting. The labour saving depends on this. [S1]",
+   "credible": "A named mechanism, its speed and the people still needed.",
+   "diligence": "Sorters still remove every kernel by hand."
+  },
+  {
+   "id": "q3",
+   "priority": true,
+   "q": "How was the 97% measured, and what is it for your highest-priced grade?",
+   "why": "One average can hide errors where they cost most. [S1]",
+   "credible": "Results by grade, sample size, line speed and who set the true grade.",
+   "diligence": "It is a single number from the training plants."
+  },
+  {
+   "id": "q4",
+   "priority": true,
+   "q": "If someone tuned a standard vision model on 5,000 kernel images, how far behind you would it be?",
+   "why": "This is the cheapest credible alternative to the 400,000-image library. [S1]",
+   "credible": "A side-by-side result on kernels neither model had seen.",
+   "diligence": "No comparison has been run."
+  },
+  {
+   "id": "q5",
+   "q": "What happened to accuracy when you moved the camera from the first pilot plant to the second?",
+   "why": "Two plants give the only available test of new lighting, dust and varieties. [S1]",
+   "credible": "Numbers from the first day and after retraining, with days needed.",
+   "diligence": "Each plant needs weeks of new labelling."
+  },
+  {
+   "id": "q6",
+   "q": "Do your agreements with the two plants let you keep and reuse their kernel images if they stop?",
+   "why": "The image library is the claimed advantage. [S1]",
+   "credible": "A written right to train and sell, without exclusivity to a plant.",
+   "diligence": "Images were collected on verbal permission."
+  },
+  {
+   "id": "q7",
+   "priority": true,
+   "q": "What result, by what date, would make each pilot plant place a paid order?",
+   "why": "Both pilots are free and there is no revenue. [S1]",
+   "credible": "A written target, a decision date and an owner for each plant.",
+   "diligence": "The pilots have no end date."
+  },
+  {
+   "id": "q8",
+   "q": "What is included in the claim that you cost 60% less than an imported sorter?",
+   "why": "The basis is not given. [S1]",
+   "credible": "Both prices with installation, spares, service and throughput matched.",
+   "diligence": "It compares a camera price with a full sorting machine."
+  },
+  {
+   "id": "q9",
+   "q": "Why would a plant buy from you instead of asking its current machinery supplier to add a camera?",
+   "why": "The supplier already services the line.",
+   "credible": "A plant that compared both, and a reason beyond price.",
+   "diligence": "No plant has been asked."
+  },
+  {
+   "id": "q10",
+   "q": "With ₹5 crore and six people, how many plants can you install and keep running in the first year?",
+   "why": "The main execution risk is field service in dusty plants. [S1]",
+   "credible": "Install days, visits per plant, spares and a hiring plan.",
+   "diligence": "Service is left until after the sales push."
+  }
+ ],
+ "redFlags": [
+  {
+   "id": "accuracy",
+   "title": "Accuracy claim has no basis stated",
+   "evidence": "97% is quoted without a test or grade mix. [S1]",
+   "concern": "Errors may sit in the most valuable grades.",
+   "benign": "Details were left out of a short note.",
+   "resolve": "Results by grade from the test described above.",
+   "consequence": "If high-priced grades fail, a plant loses money by using it."
+  },
+  {
+   "id": "pilots",
+   "title": "Two free pilots, no price tested",
+   "evidence": "No revenue is reported. [S1]",
+   "concern": "Plants may like the test but not buy.",
+   "benign": "Free pilots are common this early.",
+   "resolve": "Written pilot targets and a call with one plant owner.",
+   "consequence": "Without a paying plant, the round funds discovery, not growth."
+  },
+  {
+   "id": "rights",
+   "title": "Rights to the image library are unclear",
+   "evidence": "The library is called the company's own. No agreement is described. [S1]",
+   "concern": "The main asset may be shared or withdrawn.",
+   "benign": "Agreements may exist and simply not be mentioned.",
+   "resolve": "Data clauses from both plant agreements.",
+   "consequence": "Weak rights remove the claimed advantage."
+  }
+ ],
+ "evidenceRequests": [
+  "Results by grade from both plants, with the test method and line speed.",
+  "The pilot letters for both plants, including any image rights.",
+  "A cost sheet for one installed unit compared with one named imported sorter."
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "claim": "97% grading accuracy",
+   "type": "Company claim",
+   "source": "S1",
+   "date": "Undated",
+   "confidence": "Low: no method"
+  },
+  {
+   "id": "C2",
+   "claim": "400,000 of its own kernel images",
+   "type": "Company claim",
+   "source": "S1",
+   "date": "Undated",
+   "confidence": "Low: rights not shown"
+  },
+  {
+   "id": "C3",
+   "claim": "Two free pilots and no revenue",
+   "type": "Company claim",
+   "source": "S1",
+   "date": "Undated",
+   "confidence": "Medium: stated against interest"
+  },
+  {
+   "id": "C4",
+   "claim": "Costs 60% less than an imported sorter",
+   "type": "Company claim",
+   "source": "S1",
+   "date": "Undated",
+   "confidence": "Low: basis not given"
+  },
+  {
+   "id": "C5",
+   "claim": "Hand sorting is the likeliest winner of the next plant",
+   "type": "Investor inference",
+   "source": "none",
+   "date": "2026-01-15",
+   "confidence": "Medium: no capital or change needed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Pitch note",
+   "file": "fernleaf-note.txt",
+   "date": "Undated",
+   "read": "Read in full"
+  }
+ ],
+ "gaps": [
+  "No web research was done because the company is invented.",
+  "Rival machines, prices and food-safety rules were not researched."
+ ],
+ "inputs": [
+  {
+   "name": "Pasted text",
+   "kind": "text",
+   "status": "Read in full",
+   "note": "",
+   "text": "SYNTHETIC EXAMPLE. Every name, company and figure here is invented for testing.\n\nFernleaf Vision (fictional). Founder: Ravi Example, computer vision engineer.\nA camera and AI model that grades cashew kernels on a processing line. It replaces hand sorting by grade.\nPitch claim: \"97% accuracy, trained on our own library of 400,000 kernel images.\"\nTwo processing plants run a free pilot. No revenue. The pitch says it costs 60% less than an imported sorting machine.\nRaising Rs 5 crore seed. Six people."
+  }
+ ]
+}

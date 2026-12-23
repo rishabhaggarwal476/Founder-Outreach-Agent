@@ -1,0 +1,6 @@
+﻿Claim ID,Claim,Label,Source,Date,Location or link,Confidence and why
+C1,97% grading accuracy,Company claim,S1,Undated,,Low: no method
+C2,"400,000 of its own kernel images",Company claim,S1,Undated,,Low: rights not shown
+C3,Two free pilots and no revenue,Company claim,S1,Undated,,Medium: stated against interest
+C4,Costs 60% less than an imported sorter,Company claim,S1,Undated,,Low: basis not given
+C5,Hand sorting is the likeliest winner of the next plant,Investor inference,none,2026-01-15,,Medium: no capital or change needed
